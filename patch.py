@@ -6,13 +6,12 @@ for f in glob.glob('*.php'):
     with open(f, 'r', encoding='utf-8') as file:
         content = file.read()
     
-    # Render PHP logic: getenv("VAR") ?: "default"
-    old_str = 'new mysqli("localhost", "root", "", "price_comparison")'
-    new_str = 'new mysqli(getenv("DB_HOST") or "localhost", getenv("DB_USER") or "root", getenv("DB_PASS") or "", getenv("DB_NAME") or "price_comparison")'
+    old_str = 'new mysqli(getenv("DB_HOST") or "localhost", getenv("DB_USER") or "root", getenv("DB_PASS") or "", getenv("DB_NAME") or "price_comparison")'
+    new_str = 'new mysqli(getenv("DB_HOST") ?: "localhost", getenv("DB_USER") ?: "root", getenv("DB_PASS") ?: "", getenv("DB_NAME") ?: "price_comparison")'
     
     new_content = content.replace(old_str, new_str)
     
     with open(f, 'w', encoding='utf-8') as file:
         file.write(new_content)
 
-print("Patch complete!")
+print("Patch fixed!")
