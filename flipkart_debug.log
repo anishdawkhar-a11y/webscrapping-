@@ -1,0 +1,5 @@
+Flipkart URL: https://www.flipkart.com/search?q=laptop
+Status: 403
+Content Length: 787
+Global Error: HTTPSConnectionPool(host='www.flipkart.com', port=443): Max retries exceeded with url: /search?q=samsung%20s24 (Caused by NameResolutionError("HTTPSConnection(host='www.flipkart.com', port=443): Failed to resolve 'www.flipkart.com' ([Errno 11001] getaddrinfo failed)"))
+Global Error: HTTPSConnectionPool(host='www.flipkart.com', port=443): Max retries exceeded with url: /search?q=samsung%20s24 (Caused by NameResolutionError("HTTPSConnection(host='www.flipkart.com', port=443): Failed to resolve 'www.flipkart.com' ([Errno 11001] getaddrinfo failed)"))
